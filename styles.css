@@ -1,0 +1,31 @@
+/* Al bloque kitchen se le aplico borde de 3 px 
+de color amarillo con border, se puso un radio de 10px
+con border-radius, un color de fondo con background-color
+y tipo de letra con font-family, lo mismo se aplico a todos
+los bloques, pero con sus respectivos colores y estilos*/
+.kitchen {
+    border: 3px solid yellow;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.bedroom {
+    border: 5px solid blue;
+    border-radius: 5px;
+    background-color: rgba(137, 43, 226, 0.527);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.livingroom {
+    border: 6px solid red;
+    border-radius: 2px;
+    background-color: rgba(165, 42, 42, 0.432);
+    font-family: fantasy;
+}
+/* Al elemento kitchen bowl se le aplico un tipo
+de letra diferente al resto de su bloque y un color distinto */
+.kitchen-item__bowl {
+    font-family: sans-serif;
+    color: rgb(88, 136, 17);
+}
